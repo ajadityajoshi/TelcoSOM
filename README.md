@@ -35,7 +35,7 @@ A robust backend service for managing telecommunication subscriptions, user acco
 
 - **Language**: Java
 - **IDE**: IntelliJ IDEA
-- *(Add Database, Frameworks like Spring Boot, etc. here as the project evolves)*
+- *( Spring Boot)*
 
 ## 🤝 Contributing
 
